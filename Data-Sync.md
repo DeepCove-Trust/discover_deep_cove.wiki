@@ -8,14 +8,14 @@
   - If a newer database is available:
     - The application requests the database data from the CMS
     - The CMS returns the data as JSON
-    - The application requests sha256 checksum from the CMS
-    - The application compares the checksum with a checksum it generates with the received data
-    - If checksums do not match, user gets an error, and is told to try again later (not ideal - app should retry)
+    - The application requests sha256 hash from the CMS
+    - The application compares the hash with a hash it generates with the received data
+    - If hashes do not match, user gets an error, and is told to try again later (not ideal - app should retry)
   - If newer media files are available:
     - The application requests the zip file from the CMS
-    - The application requests sha256 checksum from the CMS
-    - The application compares the supplied checksum with one that it generates on the downloaded zip file
-    - If checksums do not match, user gets an error, and is told to try again later
+    - The application requests sha256 hash from the CMS
+    - The application compares the supplied hash with one that it generates on the downloaded zip file
+    - If hashesdo not match, user gets an error, and is told to try again later
 
 - After the application has downloaded and tested integrity of all required data:
   - The application will replace its database data with the new data EXCEPT activities and quizzes will ONLY be replaced if they have a more recent 'lastModified' date. This means that user inputs/score will be retained where appropriate)
