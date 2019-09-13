@@ -1,6 +1,6 @@
 This sections covers making a new application file to update the app on the Google Play Store
 
-# Note: the master branch should be used for deployment in order to create a release it is encouraged to merge changes from staging to master 
+**Note: the master branch should be used for deployment in order to create a release it is encouraged to merge changes from staging to master **
 
 ### Make sure that you have the 
 - key.properties file
