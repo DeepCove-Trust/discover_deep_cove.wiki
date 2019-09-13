@@ -1,3 +1,5 @@
+This sections covers making a new application file to update the app on the Google Play Store
+
 ### Make sure that you have the 
 - key.properties file
 - the keystore file (DeepCove.jks)
@@ -27,7 +29,7 @@ to this:
 ```
 and this:
 ```
-uildTypes {
+buildTypes {
        release {
            // TODO: Add your own signing config for the release build.
            // Signing with the debug keys for now,
