@@ -1,6 +1,6 @@
-After completing the steps located on the wiki page `Preparing the app for Google Play`
-
 This section describes releasing an update to the Play Store
+
+After completing the steps located on the wiki page `Preparing the app for Google Play`
 
 - Log into the play console and find release management in the menu on the left side of the console and then select release management click `Manage` under the production track 
 - select create release
