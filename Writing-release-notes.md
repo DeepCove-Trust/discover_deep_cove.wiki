@@ -19,7 +19,7 @@ example:
 **What's New**
 - We have updated the app launcher icon, tell us what you think.
 
-**Bug Fixes**
+**Bug Fixes/changes**
 - prevent audio from playing when the app is in the background
 - change track name when new QR scanned belongs to a different track than is
 currently displayed.
