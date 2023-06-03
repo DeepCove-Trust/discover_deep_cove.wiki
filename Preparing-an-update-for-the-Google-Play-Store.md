@@ -14,7 +14,7 @@ keyPassword=<password>
 keyAlias=key
 storeFile=<location of the key store file, such as /Users/<user name>/key.jks>
 ```
-#### build gradle changes
+#### app level build gradle changes
 this:
 ```
   android {
